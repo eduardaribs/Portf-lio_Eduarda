@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="pt-br" data-theme="dark" data-motion="normal">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PORTFÓLIO | EDUARDA RIBEIRO</title>
+  <link rel="preload" href="assets/fonts/CodePro.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- BORDAS DECORATIVAS -->
+  <img class="borda borda-top" src="assets/bordas.svg" alt="" aria-hidden="true">
+  <img class="borda borda-bottom" src="assets/bordas.svg" alt="" aria-hidden="true">
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <a href="#inicio" class="brand" aria-label="Ir para o início">
+      <img src="assets/logo.svg" class="brand-logo" alt="Eduarda Ribeiro — logotipo">
+    </a>
+
+   <nav class="nav" data-open="false">
+  <a href="#sobre">SOBRE MIM</a>
+  <a href="#habilidades">HABILIDADES</a>
+  <a href="#certificados">CERTIFICADOS</a>
+  <a href="#projetos">PROJETOS</a>
+  <a href="#atividades">ATIVIDADES ACADÊMICAS</a>
+  <a href="#contato">CONTATO</a>
+</nav>
+
+    <button class="theme-toggle" aria-label="Alternar tema (claro/escuro)" title="Tema">
+      <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" fill="currentColor"/>
+      </svg>
+      <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 4V2m0 20v-2M4 12H2m20 0h-2M5.64 5.64 4.22 4.22m15.56 15.56-1.42-1.42M18.36 5.64l1.42-1.42M4.22 19.78 5.64 18.36M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <!-- Botão do MENU RÁPIDO no cabeçalho -->
+    <button class="quick-menu-btn" aria-haspopup="true" aria-controls="quickMenu" aria-expanded="false" title="Menu rápido">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <rect x="4" y="6"  width="16" height="2" rx="1" fill="currentColor"></rect>
+        <rect x="4" y="11" width="16" height="2" rx="1" fill="currentColor"></rect>
+        <rect x="4" y="16" width="16" height="2" rx="1" fill="currentColor"></rect>
+      </svg>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero" id="inicio">
+    <canvas id="heroFx" class="hero-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-inner">
+      <h1 class="saudacao anim-title">
+        <span class="fino">OLÁ, EU SOU</span>
+        <span class="destaque shine">EDUARDA RIBEIRO</span>
+      </h1>
+
+      <h2 class="subtitulo type-target" data-text="DESENVOLVEDORA FULL STACK">
+        <span class="typed">DESENVOLVEDORA FULL STACK</span><span class="caret" aria-hidden="true"></span>
+      </h2>
+
+      <a href="#projetos" class="cta">Veja meus projetos</a>
+
+      <div class="social">
+        <a href="https://github.com/eduardaribs" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <img src="assets/git.svg" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/eduarda-ribeiro-409646313/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <img src="assets/linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="mailto:meduardasilvs@gmail.com" aria-label="Email" title="Email">
+          <img src="assets/email.svg" alt="Email">
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- 1) SOBRE MIM -->
+  <section id="sobre" class="sobre frame">
+    <div class="sobre-grid">
+      <div class="sobre-texto">
+        <h2 class="sec-titulo">SOBRE MIM</h2>
+        <p>
+          Sou <span class="hl">Eduarda Ribeiro</span>, estudante de
+          <span class="hl">Ciência e Tecnologia</span> e apaixonada por desenvolvimento de software.
+          Tenho me dedicado a construir minha carreira como desenvolvedora
+          <span class="hl">Full Stack</span>, unindo habilidades no front-end e back-end para criar
+          aplicações <span class="hl">completas e funcionais</span>.
+        </p>
+        <p>
+          Atualmente, possuo experiência prática com <span class="hl">HTML</span> e
+          <span class="hl">JavaScript</span>, venho me aprimorando em
+          <span class="hl">Python</span> e já desenvolvi projetos utilizando
+          <span class="hl">PHP</span>. Meu foco é aprender continuamente, explorar novas tecnologias e
+          transformar ideias em soluções digitais eficientes e criativas.
+        </p>
+      </div>
+
+      <div class="sobre-foto">
+        <div class="foto-wrap">
+          <img class="foto" src="assets/FOTO PESSOAL.jpg" alt="Foto de Eduarda Ribeiro" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) HABILIDADES -->
+  <section id="habilidades" class="habilidades frame">
+    <div class="wrap">
+      <h2 class="sec-titulo">HABILIDADES</h2>
+
+      <div class="skills-grid">
+        <div class="skill"><div class="skill-card" title="Python"><img src="assets/python.svg" alt="Python" class="skill-icon"></div><span class="skill-name">Python</span></div>
+        <div class="skill"><div class="skill-card" title="JavaScript"><img src="assets/js.svg" alt="JavaScript" class="skill-icon"></div><span class="skill-name">JavaScript</span></div>
+        <div class="skill"><div class="skill-card" title="PHP"><img src="assets/php.svg" alt="PHP" class="skill-icon"></div><span class="skill-name">PHP</span></div>
+        <div class="skill"><div class="skill-card" title="C++"><img src="assets/c++.svg" alt="C++" class="skill-icon"></div><span class="skill-name">C++</span></div>
+        <div class="skill"><div class="skill-card" title="HTML5"><img src="assets/html.svg" alt="HTML5" class="skill-icon"></div><span class="skill-name">HTML5</span></div>
+
+        <div class="skill"><div class="skill-card" title="PostgreSQL"><img src="assets/postgresql.svg" alt="PostgreSQL" class="skill-icon"></div><span class="skill-name">PostgreSQL</span></div>
+        <div class="skill"><div class="skill-card" title="Laravel"><img src="assets/laravel.svg" alt="Laravel" class="skill-icon"></div><span class="skill-name">Laravel</span></div>
+        <div class="skill"><div class="skill-card" title="Figma"><img src="assets/figma.svg" alt="Figma" class="skill-icon"></div><span class="skill-name">Figma</span></div>
+        <div class="skill"><div class="skill-card" title="MySQL"><img src="assets/mysql.svg" alt="MySQL" class="skill-icon"></div><span class="skill-name">MySQL</span></div>
+        <div class="skill"><div class="skill-card" title="Power BI"><img src="assets/powerbi.svg" alt="Power BI" class="skill-icon"></div><span class="skill-name">Power BI</span></div>
+      </div>
+    </div>
+  </section>
+<!-- CERTIFICADOS -->
+<section id="certificados" class="certificados frame">
+  <div class="wrap">
+    <h2 class="sec-titulo big">CERTIFICADOS</h2>
+    <p class="cert-sub">Cursos concluídos que validam minhas competências técnicas.</p>
+
+    <div class="cert-grid">
+      <!-- Lógica de Programação (JS) -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="assets/CERTICADOLOGICA.png" alt="Certificado Alura - Lógica de Programação com JavaScript">
+        </div>
+        <h3 class="cert-title">Lógica de Programação</h3>
+        <p class="cert-meta">Alura • 6h • 22/05/2025</p>
+        <a class="cert-cta" href="assets/CERTICADOLOGICA.png" target="_blank" rel="noopener">Ver certificado</a>
+      </article>
+
+      <!-- HTML e CSS -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="assets/CERTIFICADOHTML.png" alt="Certificado Alura - HTML e CSS">
+        </div>
+        <h3 class="cert-title">HTML e CSS: Ambientes e Tags</h3>
+        <p class="cert-meta">Alura • 8h • 30/06/2025</p>
+        <a class="cert-cta" href="assets/CERTIFICADOHTML.png" target="_blank" rel="noopener">Ver certificado</a>
+      </article>
+
+      <!-- Python -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="assets/CERTIFICADOPYTHON.png" alt="Certificado Alura - Python: crie sua primeira aplicação">
+        </div>
+        <h3 class="cert-title">Python: Primeira Aplicação</h3>
+        <p class="cert-meta">Alura • 8h • 12/06/2025</p>
+        <a class="cert-cta" href="assets/CERTIFICADOPYTHON.png" target="_blank" rel="noopener">Ver certificado</a>
+      </article>
+
+      <!-- PHP -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="assets/CERTIFICADOPHP.png" alt="Certificado Alura - PHP na Web: PSRs e boas práticas">
+        </div>
+        <h3 class="cert-title">PHP na Web: Boas Práticas e PSRs</h3>
+        <p class="cert-meta">Alura • 8h • 30/07/2025</p>
+        <a class="cert-cta" href="assets/CERTIFICADOPHP.png" target="_blank" rel="noopener">Ver certificado</a>
+      </article>
+
+      <!-- Power BI -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="assets/CERTIFICADOBI.png" alt="Certificado Alura - Power BI Desktop: primeiro dashboard">
+        </div>
+        <h3 class="cert-title">Power BI Desktop: Primeiro Dashboard</h3>
+        <p class="cert-meta">Alura • 8h • 24/07/2025</p>
+        <a class="cert-cta" href="assets/CERTIFICADOBI.png" target="_blank" rel="noopener">Ver certificado</a>
+      </article>
+      <!-- LARAVEL -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="assets/CERTIFICADOLARAVEL.png" alt="Certificado Alura - Laravel: Criando uma aplicação com MVC">
+        </div>
+        <h3 class="cert-title">Laravel: Criando uma aplicação com MVC</h3>
+        <p class="cert-meta">Alura • 8h • 15/06/2025</p>
+        <a class="cert-cta" href="assets/CERTIFICADOLARAVEL.png" target="_blank" rel="noopener">Ver certificado</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <!-- 3) PROJETOS -->
+  <section id="projetos" class="projetos frame">
+    <div class="wrap">
+      <h2 class="sec-titulo big">PROJETOS</h2>
+
+      <div class="proj-carousel">
+        <button id="projPrev" class="car-arrow car-prev" aria-label="Projeto anterior" title="Anterior">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div id="projTrack" class="proj-track">
+          <!-- Projeto 1 -->
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="assets/jogonsecreto.png" alt="Jogo do Número Secreto" loading="lazy">
+            </div>
+            <h3 class="proj-title">Jogo do Número Secreto</h3>
+            <p class="proj-text">Jogo interativo de adivinhação com dicas “maior/menor”.</p>
+            <a class="proj-cta" href="https://jogo-one-zeta-29.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span>Acesse o projeto</span>
+              <svg class="ext" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="assets/alurabooks.png" alt="Alura Books" loading="lazy">
+            </div>
+            <h3 class="proj-title">Alura Books</h3>
+            <p class="proj-text">Loja de livros responsiva com filtros e busca.</p>
+            <a class="proj-cta" href="https://alura-books-lovat-chi.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span>Confira o site</span>
+              <svg class="ext" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+  <!-- Projeto 5 -->
+  <article class="proj-card">
+    <div class="proj-media">
+      <img src="assets/gatito.png" alt="Dashboard Gatito Petshop no Power BI" loading="lazy">
+    </div>
+    <h3 class="proj-title">Dashboard Gatito Petshop</h3>
+    <p class="proj-text">Painel em Power BI com KPIs de vendas e faturamento por bairro.</p>
+    <a class="proj-cta" href="https://app.powerbi.com/groups/me/reports/f6d81f10-0074-41bf-b1e8-c6c5f32dcd68?pbi_source=desktop" target="_blank" rel="noopener noreferrer">
+      <span>Abrir no Power BI</span>
+      <svg class="ext" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </article>
+          <!-- Projeto 4 -->
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="assets/carrinho.png" alt="Carrinho de Compras" loading="lazy">
+            </div>
+            <h3 class="proj-title">Carrinho de Compras</h3>
+            <p class="proj-text">Aplicação web para simular adição e cálculo de compras.</p>
+            <a class="proj-cta" href="#" target="_blank" rel="noopener noreferrer">
+              <span>Ver projeto</span>
+              <svg class="ext" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+          <!-- Projeto 3 -->
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="assets/adivinha.png" alt="Adivinha Livros" loading="lazy">
+            </div>
+            <h3 class="proj-title">Adivinha Livros</h3>
+            <p class="proj-text">Jogo para adivinhar o título do livro a partir de dicas.</p>
+            <a class="proj-cta" href="https://adivinha-livro.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span>Teste agora</span>
+              <svg class="ext" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <button id="projNext" class="car-arrow car-next" aria-label="Próximo projeto" title="Próximo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) ATIVIDADES + PRODUÇÕES -->
+  <section id="academico" class="frame frame--merge">
+    <section id="atividades" class="atividades">
+      <div class="wrap">
+        <h2 class="sec-titulo big">ATIVIDADES ACADÊMICAS</h2>
+
+        <div class="carousel">
+          <button id="ativPrev" class="car-arrow car-prev" aria-label="Anterior" title="Anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div id="ativTrack" class="car-track">
+            <!-- 1) JOVEM TECH -->
+            <article class="card-atividade">
+              <div class="card-media">
+                <img src="assets/jovemtech.jpg" alt="Jovem Tech 2025" loading="lazy">
+              </div>
+              <h3 class="card-title">Jovem Tech 2025</h3>
+              <p class="card-text">
+                Formação em inovação e tecnologia com trilhas em Front-End, Back-End e Data Science.
+              </p>
+            </article>
+
+            <!-- 2) RESIDÊNCIA -->
+            <article class="card-atividade">
+              <div class="card-media"><img src="assets/residencia.jpg" alt="Residência em TIC" loading="lazy"></div>
+              <h3 class="card-title">Residência em TIC</h3>
+              <p class="card-text">Sistema de gestão de eventos acadêmicos para a UEMA.</p>
+            </article>
+
+            <!-- 3) PROJETO CIENTISTAS -->
+            <article class="card-atividade">
+              <div class="card-media"><img src="assets/cientistas.jpg" alt="Projeto Cientistas de Alcantara" loading="lazy"></div>
+              <h3 class="card-title">Cientistas de Alcantara</h3>
+              <p class="card-text">Oficinas de satélites, programação e robótica em Alcântara (MA).</p>
+            </article>
+
+            <!-- 4) GRUPO SINAPSE -->
+            <article class="card-atividade">
+              <div class="card-media"><img src="assets/sinapse.jpg" alt="Grupo Sinapse" loading="lazy"></div>
+              <h3 class="card-title">Grupo Sinapse</h3>
+              <p class="card-text">Conteúdos sobre IA e análise de dados no DartiLab.</p>
+            </article>
+          </div>
+
+          <button id="ativNext" class="car-arrow car-next" aria-label="Próximo" title="Próximo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="frame-sep">
+
+    <section id="producoes" class="producoes">
+      <div class="wrap">
+        <h2 class="sec-titulo big">PRODUÇÕES</h2>
+        <p class="producoes-sub">Projetos e artigos de TI com foco em inovação e prática.</p>
+
+        <div class="pub-grid">
+          <article class="pub-card">
+            <h3 class="pub-title">Sensoriamento para Infraestrutura Portuária</h3>
+            <p class="pub-text">Sensores IoT e IA para monitoramento de variáveis em portos.</p>
+            <a class="pub-cta" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/15282989">
+              <span>Acesse a publicação</span>
+              <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="pub-card">
+            <h3 class="pub-title">Ambientes Imersivos no Ensino Virtual</h3>
+            <p class="pub-text">Uso de óculos de RV como recurso pedagógico.</p>
+            <a class="pub-cta" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/15161253">
+              <span>Acesse a publicação</span>
+              <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-9 9M5 7v14h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- 5) CONTATO -->
+  <section id="contato" class="contato">
+    <div class="wrap contact-grid">
+      <aside class="c-left">
+        <h2 class="c-title">VAMOS <span>CONVERSAR?</span></h2>
+        <p class="c-sub">Disponível para <strong>projetos web</strong>, <strong>integrações</strong> e <strong>front-end</strong>. Envie um e-mail ou preencha o formulário.</p>
+
+        <div class="c-list">
+          <a class="c-item" href="mailto:meduardasilvs@gmail.com">
+            <span class="c-k"><img class="c-ico" src="assets/email.svg" alt="" aria-hidden="true"> E-mail</span>
+            <span class="c-v">meduardasilvs@gmail.com</span>
+          </a>
+          <a class="c-item" target="_blank" rel="noopener" href="https://www.linkedin.com/in/eduarda-ribeiro-409646313/">
+            <span class="c-k"><img class="c-ico" src="assets/linkedin.svg" alt="" aria-hidden="true"> LinkedIn</span>
+            <span class="c-v">@eduarda-ribeiro</span>
+          </a>
+          <a class="c-item" target="_blank" rel="noopener" href="https://github.com/eduardaribs">
+            <span class="c-k"><img class="c-ico" src="assets/git.svg" alt="" aria-hidden="true"> GitHub</span>
+            <span class="c-v">github.com/eduardaribs</span>
+          </a>
+          <button id="copyEmail" class="c-item ghost" type="button" data-copy="meduardasilvs@gmail.com" title="Copiar e-mail">
+            <span class="c-k"><img class="c-ico" src="assets/email.svg" alt="" aria-hidden="true"> Copiar e-mail</span>
+            <span class="c-v">Clique para copiar</span>
+          </button>
+        </div>
+
+        <small class="c-note">Agenda aberta e prazos transparentes.</small>
+      </aside>
+
+      <div class="c-right">
+        <form id="contactForm" class="c-form" method="POST" action="https://formspree.io/f/xwpqzppw" data-endpoint="https://formspree.io/f/xwpqzppw" novalidate>
+          <input type="hidden" name="_subject" value="Novo contato do Portfólio" />
+          <input type="hidden" name="_language" value="pt-BR" />
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="row two">
+            <label class="f"><span>Seu nome</span><input type="text" name="nome" required></label>
+            <label class="f"><span>Seu e-mail</span><input type="email" name="email" required></label>
+          </div>
+
+          <label class="f"><span>Assunto</span><input type="text" name="assunto" placeholder="Ex.: Proposta de landing page" required></label>
+          <label class="f"><span>Mensagem</span><textarea name="mensagem" rows="9" required></textarea></label>
+
+          <button class="c-send" type="submit">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M22 2l-7 20-4-9-9-4 20-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            Enviar mensagem
+          </button>
+
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU RÁPIDO (painel lateral + backdrop) ===== -->
+  <div class="quick-menu-backdrop" data-open="false" tabindex="-1" aria-hidden="true"></div>
+  <aside id="quickMenu" class="quick-menu" aria-label="Menu rápido" data-open="false">
+    <header class="qm-head">
+      <span class="qm-title">Navegação</span>
+      <button class="qm-close" aria-label="Fechar">✕</button>
+    </header>
+    <nav class="qm-list">
+      <a href="#inicio">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        Início
+      </a>
+      <a href="#sobre">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm7 9a7 7 0 0 0-14 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Sobre mim
+      </a>
+      <a href="#habilidades">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        Habilidades
+      </a>
+      <a href="#certificados">
+  <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 4h12v14H6zM8 20h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Certificados
+</a>
+
+      <a href="#projetos">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M7 3v8m10-8v8M5 21h14a2 2 0 0 0 2-2V7H3v12a2 2 0 0 0 2 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        Projetos
+      </a>
+      <a href="#atividades">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Atividades
+      </a>
+      <a href="#producoes">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H4zM8 20h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Produções
+      </a>
+      <a href="#contato">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10v8a2 2 0 0 1-2 2H5l-2 2V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15 3h6v6M21 3l-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Contato
+      </a>
+
+      <!-- Configurações dentro do menu -->
+      <button class="qm-item-btn" type="button" data-action="settings">
+        <svg class="qm-ico" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 15a3 3 0 1 0-3-3 3 3 0 0 0 3 3Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.05.05a2 2 0 1 1-2.83 2.83l-.05-.05A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 .31 1.7 1.7 0 0 0-.7 1.39V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-.7-1.39 1.7 1.7 0 0 0-1 .31 1.7 1.7 0 0 0-1.87.34l-.05.05A2 2 0 1 1 2.1 17.8l.05-.05A1.7 1.7 0 0 0 2.5 16a1.7 1.7 0 0 0-.31-1 1.7 1.7 0 0 0-1.39-.7H.7a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.39-.7 1.7 1.7 0 0 0 .31-1 1.7 1.7 0 0 0-.34-1.87l-.05-.05A2 2 0 1 1 4.93 2.1l.05.05A1.7 1.7 0 0 0 6.8 2.5a1.7 1.7 0 0 0 1-.31 1.7 1.7 0 0 0 .7-1.39V.7a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 .7 1.39 1.7 1.7 0 0 0 1 .31 1.7 1.7 0 0 0 1.87-.34l.05-.05A2 2 0 1 1 21.9 4.93l-.05.05A1.7 1.7 0 0 0 21.5 6.8c0 .36.11.71.31 1a1.7 1.7 0 0 0 1.39.7h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.39.7 1.7 1.7 0 0 0-.31 1Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        Configurações
+      </button>
+    </nav>
+  </aside>
+  <!-- ===== /MENU RÁPIDO ===== -->
+
+  <!-- SETTINGS / TO-TOP / FOOTER -->
+  <div class="settings-backdrop" data-open="false" tabindex="-1" aria-hidden="true"></div>
+  <dialog id="settings" class="settings" aria-label="Configurações">
+    <header class="settings-head">
+      <h3>Configurações</h3>
+      <button class="settings-close" aria-label="Fechar">✕</button>
+    </header>
+
+    <div class="settings-body">
+      <div class="setting">
+        <label for="themeSelect">Tema</label>
+        <select id="themeSelect">
+          <option value="dark">Escuro</option>
+          <option value="light">Claro</option>
+          <option value="system">Seguir o sistema</option>
+        </select>
+      </div>
+
+      <div class="setting">
+        <label class="switch">
+          <input id="motionToggle" type="checkbox">
+          <span class="slider"></span>
+        </label>
+        <span>Reduzir animações</span>
+      </div>
+
+      <div class="setting">
+        <label class="switch">
+          <input id="bordersToggle" type="checkbox">
+          <span class="slider"></span>
+        </label>
+        <span>Ocultar bordas decorativas</span>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <button class="to-top" aria-label="Voltar ao topo">↑</button>
+
+  <footer class="footer">
+    <div class="footer-bar">
+      <div class="footer-left" aria-hidden="true"></div>
+      <div class="footer-center">© 2025 Eduarda Ribeiro</div>
+      <div class="footer-right">
+        <a class="fi" href="https://www.linkedin.com/in/eduarda-ribeiro-409646313/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="assets/linkedin.svg" alt="LinkedIn">
+        </a>
+        <a class="fi" href="https://github.com/eduardaribs" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <img src="assets/git.svg" alt="GitHub">
+        </a>
+        <a class="fi" href="mailto:meduardasilvs@gmail.com" aria-label="Email">
+          <img src="assets/email.svg" alt="Email">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
